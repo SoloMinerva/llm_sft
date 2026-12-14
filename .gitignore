@@ -1,0 +1,38 @@
+# 严禁提交密钥与环境变量
+.env
+.env.*
+*secret*
+*token*
+*key*.txt
+*password*
+*askpass*
+*.pem
+*.ppk
+
+# 严禁提交大模型权重与大体积二进制文件
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.pdf
+
+# 训练输出与缓存
+checkpoints/
+saves/
+runs/
+wandb/
+logs/
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
